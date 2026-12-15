@@ -1,0 +1,62 @@
+/* Etiqueta da loja para a Mandaê: 10 × 15 cm (térmica) ou A4 com 4 por folha (2 × 2). Só preto, para térmica. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { background: #f0f0f1; color: #000; font: 13px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+
+.ae-etq-barra { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 10px 20px; background: #fff; border-bottom: 1px solid #dcdcde; }
+.ae-etq-barra a { color: #2271b1; text-decoration: none; }
+.ae-etq-barra a:hover { text-decoration: underline; }
+.ae-etq-formatos { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; color: #50575e; }
+.ae-etq-formatos strong { color: #1d2327; }
+.ae-etq-aviso { color: #8a4b00; }
+.ae-etq-imprimir { margin-left: auto; min-height: 36px; padding: 6px 16px; border: 1px solid #2271b1; border-radius: 3px; background: #2271b1; color: #fff; font: inherit; cursor: pointer; }
+.ae-etq-imprimir:hover { background: #135e96; }
+.ae-etq-vazio { margin: 40px auto; max-width: 480px; text-align: center; color: #50575e; }
+
+.ae-etq-folhas { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; padding: 24px; }
+.ae-etq { display: flex; flex-direction: column; gap: 3mm; width: 100mm; height: 150mm; padding: 5mm; overflow: hidden; background: #fff; border: 1px solid #c3c4c7; }
+
+.ae-etq-topo { display: flex; align-items: center; justify-content: space-between; gap: 3mm; padding-bottom: 2.5mm; border-bottom: 0.4mm solid #000; }
+.ae-etq-loja { font-size: 16px; font-weight: 700; }
+/* Térmica imprime só preto: o logo vai em tons de cinza para não sair borrado */
+.ae-etq-logo { display: block; max-width: 42mm; max-height: 13mm; width: auto; height: auto; filter: grayscale(1) contrast(1.2); }
+.ae-etq-servico { font-size: 9px; line-height: 1.3; text-align: right; text-transform: uppercase; letter-spacing: 0.05em; }
+.ae-etq-servico strong { font-size: 13px; letter-spacing: 0.02em; }
+
+.ae-etq-codigo { display: flex; flex-direction: column; align-items: center; gap: 1.5mm; padding: 1mm 0 2.5mm; border-bottom: 0.2mm solid #000; }
+.ae-etq-barras { display: block; max-width: 100%; }
+.ae-etq-rastreio { font: 700 19px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.08em; }
+
+.ae-etq-venda { display: flex; align-items: flex-end; justify-content: space-between; gap: 3mm; }
+.ae-etq-venda strong { font-size: 22px; line-height: 1; }
+.ae-etq-volume { font-size: 11px; color: #000; }
+
+.ae-etq-rot { display: block; margin-bottom: 0.8mm; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+.ae-etq-bloco { display: flex; flex-direction: column; gap: 0.4mm; }
+.ae-etq-dest { flex: 1; min-height: 0; overflow: hidden; padding: 2.5mm 0; border-top: 0.2mm solid #000; font-size: 13.5px; }
+.ae-etq-nome { font-size: 16px; line-height: 1.25; }
+.ae-etq-rua { font-weight: 600; }
+.ae-etq-cidade { font-size: 15px; }
+.ae-etq-rem { padding-top: 2mm; border-top: 0.2mm solid #000; font-size: 10.5px; }
+
+/* A4: as etiquetas ocupam um quarto da folha (105 × 148,5 mm) */
+.ae-etq-formato-a4 .ae-etq { width: 105mm; height: 148mm; }
+
+@media screen and (max-width: 782px) {
+  .ae-etq-barra { padding: 10px 12px; }
+  .ae-etq-imprimir { width: 100%; min-height: 40px; margin-left: 0; }
+  .ae-etq-folhas { padding: 12px 0; }
+}
+
+@media print {
+  body { background: #fff; }
+  .ae-etq-barra, .ae-etq-vazio { display: none !important; }
+  .ae-etq-folhas { display: block; gap: 0; padding: 0; }
+  .ae-etq { border: 0; break-inside: avoid; page-break-inside: avoid; }
+  .ae-etq-formato-10x15 .ae-etq { break-after: page; page-break-after: always; }
+  .ae-etq-formato-10x15 .ae-etq:last-child { break-after: auto; page-break-after: auto; }
+  .ae-etq-formato-a4 .ae-etq-folhas { display: grid; grid-template-columns: 105mm 105mm; grid-auto-rows: 148mm; }
+  .ae-etq-formato-a4 .ae-etq { outline: 0.1mm dashed #8c8f94; outline-offset: -0.1mm; }
+  .ae-etq-formato-a4 .ae-etq:nth-child(4n) { break-after: page; page-break-after: always; }
+}
+@page { margin: 0; }

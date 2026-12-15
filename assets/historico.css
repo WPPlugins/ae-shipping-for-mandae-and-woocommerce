@@ -1,0 +1,27 @@
+/* AE Shipping for Mandaê: histórico de rastreio (linha do tempo). Neutro: herda fonte e cor do tema/painel. */
+.aesfm-historico { list-style: none; margin: 0; padding: 0; }
+.aesfm-historico-item { position: relative; display: grid; grid-template-columns: minmax(180px, 280px) 1fr; gap: 4px 24px; padding: 14px 0 14px 36px; }
+.aesfm-historico-item + .aesfm-historico-item { border-top: 1px solid rgba(127, 127, 127, .18); }
+.aesfm-historico-item::before { content: ""; position: absolute; left: 7px; top: 0; bottom: 0; width: 2px; background: rgba(127, 127, 127, .25); }
+.aesfm-historico-item:first-child::before { top: 22px; }
+.aesfm-historico-item:last-child::before { bottom: auto; height: 22px; }
+.aesfm-historico-item:only-child::before { display: none; }
+.aesfm-historico-ponto { position: absolute; left: 2px; top: 17px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2px solid rgba(127, 127, 127, .55); box-sizing: border-box; }
+.aesfm-historico-item.is-atual .aesfm-historico-ponto { background: currentColor; border-color: currentColor; }
+.aesfm-historico-item--entregue.is-atual .aesfm-historico-ponto { background: #1a7f37; border-color: #1a7f37; }
+.aesfm-historico-item--problema .aesfm-historico-ponto,
+.aesfm-historico-item--devolucao .aesfm-historico-ponto,
+.aesfm-historico-item--devolvido .aesfm-historico-ponto { border-color: #b32d2e; }
+.aesfm-historico-item--problema.is-atual .aesfm-historico-ponto,
+.aesfm-historico-item--devolucao.is-atual .aesfm-historico-ponto,
+.aesfm-historico-item--devolvido.is-atual .aesfm-historico-ponto { background: #b32d2e; }
+.aesfm-historico-cab strong { display: block; line-height: 1.35; }
+.aesfm-historico-cab time { display: block; margin-top: 2px; font-size: .9em; opacity: .7; font-variant-numeric: tabular-nums; }
+.aesfm-historico-item:not(.is-atual) .aesfm-historico-cab strong { font-weight: 600; }
+.aesfm-historico-txt p { margin: 0; line-height: 1.45; }
+.aesfm-historico-txt p + p { margin-top: 2px; }
+.aesfm-historico-local, .aesfm-historico-orig { font-size: .88em; opacity: .7; }
+.aesfm-historico-vazio { margin: 0; opacity: .75; }
+@media (max-width: 640px) {
+    .aesfm-historico-item { grid-template-columns: 1fr; }
+}

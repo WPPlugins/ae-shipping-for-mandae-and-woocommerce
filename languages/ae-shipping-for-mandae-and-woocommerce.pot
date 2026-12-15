@@ -1,0 +1,2315 @@
+# Copyright (C) 2026 AEPress
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: AE Shipping for Mandaê and WooCommerce 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ae-shipping-for-mandae-and-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-08T21:07:40+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: ae-shipping-for-mandae-and-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: ae-shipping-for-mandae-and-woocommerce.php
+msgid "AE Shipping for Mandaê and WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: ae-shipping-for-mandae-and-woocommerce.php
+msgid "https://aepress.com.br/plugins/ae-shipping-for-mandae-and-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: ae-shipping-for-mandae-and-woocommerce.php
+msgid "Connects WooCommerce to Mandaê: real-time shipping rates at checkout, orders sent to Mandaê with their own tracking code, printable labels, tracking by webhook, automatic order statuses and a \"shipped\" email to the customer."
+msgstr ""
+
+#. Author of the plugin
+#: ae-shipping-for-mandae-and-woocommerce.php
+msgid "AEPress"
+msgstr ""
+
+#. Author URI of the plugin
+#: ae-shipping-for-mandae-and-woocommerce.php
+msgid "https://aepress.com.br/"
+msgstr ""
+
+#: ae-shipping-for-mandae-and-woocommerce.php:44
+msgid "AE Shipping for Mandaê and WooCommerce needs WooCommerce to be active."
+msgstr ""
+
+#: ae-shipping-for-mandae-and-woocommerce.php:69
+#: includes/funcoes.php:346
+msgid "Settings"
+msgstr ""
+
+#: ae-shipping-for-mandae-and-woocommerce.php:74
+msgid "Plugin site"
+msgstr ""
+
+#: ae-shipping-for-mandae-and-woocommerce.php:75
+#: includes/funcoes.php:342
+msgid "Support"
+msgstr ""
+
+#: includes/admin.php:37
+#: includes/admin.php:198
+#: includes/class-aesfm-integracao.php:135
+msgid "Mandaê settings"
+msgstr ""
+
+#: includes/admin.php:56
+#: includes/class-aesfm-integracao.php:32
+msgid "Account and environment"
+msgstr ""
+
+#: includes/admin.php:56
+msgid "Token, IDs and tracking notice"
+msgstr ""
+
+#: includes/admin.php:57
+msgid "Paste the token and enable"
+msgstr ""
+
+#: includes/admin.php:57
+msgid "Mandaê app → Account settings → API. Each environment has its own token."
+msgstr ""
+
+#: includes/admin.php:58
+msgid "Test the connection"
+msgstr ""
+
+#: includes/admin.php:58
+msgid "Save, then use the \"Test connection\" button at the top."
+msgstr ""
+
+#: includes/admin.php:59
+msgid "Fill in customer ID and tracking prefix"
+msgstr ""
+
+#: includes/admin.php:59
+msgid "Needed to send orders and print labels. Both are in the Mandaê app."
+msgstr ""
+
+#: includes/admin.php:60
+msgid "Register the webhook"
+msgstr ""
+
+#: includes/admin.php:60
+msgid "Copy the values in \"Tracking notice (webhook)\" below into the Mandaê app. The step is marked done on the first notice."
+msgstr ""
+
+#: includes/admin.php:62
+#: includes/class-aesfm-integracao.php:47
+msgid "Shipping at checkout"
+msgstr ""
+
+#: includes/admin.php:62
+msgid "Services, pickup postcode and sizes"
+msgstr ""
+
+#: includes/admin.php:63
+msgid "Add the services to a shipping zone"
+msgstr ""
+
+#: includes/admin.php:63
+msgid "WooCommerce → Settings → Shipping → your zone → Add shipping method → Mandaê. One per service."
+msgstr ""
+
+#: includes/admin.php:64
+msgid "Products with weight and dimensions"
+msgstr ""
+
+#: includes/admin.php:64
+msgid "Products without them do not get a quote. The dashboard lists the ones missing."
+msgstr ""
+
+#: includes/admin.php:66
+#: includes/class-aesfm-integracao.php:67
+msgid "Sending orders"
+msgstr ""
+
+#: includes/admin.php:66
+msgid "When it goes, NF-e and label"
+msgstr ""
+
+#: includes/admin.php:67
+msgid "CPF/CNPJ and neighbourhood at checkout"
+msgstr ""
+
+#: includes/admin.php:69
+#: includes/class-aesfm-integracao.php:89
+msgid "Tracking and statuses"
+msgstr ""
+
+#: includes/admin.php:69
+msgid "Order status and what the customer sees"
+msgstr ""
+
+#: includes/admin.php:70
+#: includes/class-aesfm-integracao.php:105
+msgid "Alerts and log"
+msgstr ""
+
+#: includes/admin.php:70
+msgid "Who is warned and the call history"
+msgstr ""
+
+#. translators: 1: steps done, 2: total steps
+#: includes/admin.php:80
+msgid "Setup"
+msgstr ""
+
+#. translators: 1: steps done, 2: total steps
+#: includes/admin.php:80
+msgid "%1$d of %2$d done"
+msgstr ""
+
+#: includes/admin.php:81
+msgid "Setup steps"
+msgstr ""
+
+#. translators: %d: number of pending items
+#: includes/admin.php:86
+msgid "Optional"
+msgstr ""
+
+#. translators: %d: number of pending items
+#: includes/admin.php:86
+msgid "%d pending"
+msgid_plural "%d pending"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of pending items
+#: includes/admin.php:86
+msgid "Done"
+msgstr ""
+
+#. translators: 1: date and time, 2: number of open parcels, 3: number of parcels checked
+#: includes/admin.php:106
+msgid "Last tracking check: %1$s · %2$d open parcel(s), %3$d checked with Mandaê."
+msgstr ""
+
+#: includes/admin.php:107
+msgid "The webhook is arriving, so each parcel is checked at most once a day as a backup."
+msgstr ""
+
+#: includes/admin.php:107
+msgid "No webhook in the last 48 hours: parcels are checked at the configured interval."
+msgstr ""
+
+#: includes/admin.php:115
+msgid "Last calls to Mandaê"
+msgstr ""
+
+#: includes/admin.php:115
+msgid "When"
+msgstr ""
+
+#: includes/admin.php:115
+msgid "Call"
+msgstr ""
+
+#: includes/admin.php:115
+msgid "Reference"
+msgstr ""
+
+#: includes/admin.php:115
+msgid "Result"
+msgstr ""
+
+#: includes/admin.php:118
+#: includes/admin.php:291
+msgid "Error"
+msgstr ""
+
+#: includes/admin.php:125
+#: includes/admin.php:229
+#: includes/admin.php:241
+#: includes/admin.php:258
+#: includes/admin.php:342
+#: includes/etiqueta.php:110
+#: includes/nota.php:189
+#: includes/nota.php:196
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/admin.php:126
+msgid "Paste the token of the selected environment and save first."
+msgstr ""
+
+#. translators: 1: environment, 2: result
+#: includes/admin.php:128
+msgid "Mandaê (%1$s): %2$s"
+msgstr ""
+
+#: includes/admin.php:140
+msgid "Tracking history"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/admin.php:152
+msgid "checked %s"
+msgstr ""
+
+#: includes/admin.php:154
+msgid "Open on the carrier site"
+msgstr ""
+
+#: includes/admin.php:155
+#: includes/admin.php:191
+msgid "Refresh tracking"
+msgstr ""
+
+#: includes/admin.php:174
+msgid "track"
+msgstr ""
+
+#: includes/admin.php:176
+msgid "sandbox (test)"
+msgstr ""
+
+#: includes/admin.php:177
+msgid "with NF-e"
+msgstr ""
+
+#: includes/admin.php:177
+msgid "without NF-e"
+msgstr ""
+
+#. translators: %s: price
+#: includes/admin.php:180
+msgid "Shipping charged by Mandaê: %s"
+msgstr ""
+
+#. translators: %d: number of tracking events
+#: includes/admin.php:184
+msgid "See history (%d update)"
+msgid_plural "See history (%d updates)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin.php:190
+msgid "Print label"
+msgstr ""
+
+#: includes/admin.php:192
+msgid "Open the Mandaê PDF label"
+msgstr ""
+
+#: includes/admin.php:192
+msgid "Open the store label"
+msgstr ""
+
+#: includes/admin.php:193
+msgid "Cancelling is done in the Mandaê app (the API does not cancel parcels)."
+msgstr ""
+
+#: includes/admin.php:198
+msgid "To send orders, fill in token, customer ID and tracking prefix in"
+msgstr ""
+
+#. translators: 1: attempt, 2: maximum attempts
+#: includes/admin.php:205
+msgid "Mandaê did not answer. New automatic attempt scheduled (%1$d of %2$d)."
+msgstr ""
+
+#: includes/admin.php:206
+msgid "The shipping of this order is not Mandaê. To ship with Mandaê anyway, use the button."
+msgstr ""
+
+#: includes/admin.php:208
+msgid "In the queue: goes to Mandaê in a moment."
+msgstr ""
+
+#. translators: %s: order statuses
+#: includes/admin.php:212
+msgid "Goes to Mandaê automatically when the status is %s."
+msgstr ""
+
+#: includes/admin.php:213
+msgid "Goes to Mandaê automatically when the NF-e is issued."
+msgstr ""
+
+#: includes/admin.php:213
+msgid "Manual sending: use the button when the order is ready."
+msgstr ""
+
+#: includes/admin.php:217
+msgid "Retry"
+msgstr ""
+
+#: includes/admin.php:217
+#: includes/admin.php:277
+msgid "Send to Mandaê"
+msgstr ""
+
+#: includes/admin.php:218
+msgid "No NF-e yet: if you send now, the invoice does not go with it."
+msgstr ""
+
+#. translators: %s: error
+#: includes/admin.php:264
+msgid "Could not generate the label: %s"
+msgstr ""
+
+#. translators: %s: error
+#: includes/admin.php:264
+msgid "Mandaê label"
+msgstr ""
+
+#: includes/admin.php:277
+msgid "Print Mandaê labels"
+msgstr ""
+
+#: includes/admin.php:293
+msgid "Not sent"
+msgstr ""
+
+#: includes/admin.php:307
+#: includes/envio.php:145
+msgid "Mandaê is not set up to send orders: token, customer ID or tracking prefix missing."
+msgstr ""
+
+#. translators: %d: number of orders
+#: includes/admin.php:318
+msgid "%d order queued for Mandaê. The result shows in each order in a moment."
+msgid_plural "%d orders queued for Mandaê. The result shows in each order in a moment."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of orders
+#: includes/admin.php:318
+msgid "No order of the selection can go to Mandaê (already sent, not paid or cancelled)."
+msgstr ""
+
+#. translators: %d: number of orders
+#: includes/admin.php:320
+msgid "%d had already been sent."
+msgid_plural "%d had already been sent."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of labels
+#: includes/admin.php:330
+msgid "%d label ready."
+msgid_plural "%d labels ready."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of labels
+#: includes/admin.php:330
+msgid "Open PDF"
+msgstr ""
+
+#. translators: %d: number of labels
+#: includes/admin.php:330
+msgid "The link is valid for 1 hour."
+msgstr ""
+
+#. translators: %d: number of orders
+#: includes/admin.php:332
+#: includes/etiqueta.php:149
+msgid "%d order of the selection was not sent to Mandaê yet."
+msgid_plural "%d orders of the selection were not sent to Mandaê yet."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-aesfm-email-atualizacao.php:14
+msgid "Delivery update (Mandaê)"
+msgstr ""
+
+#: includes/class-aesfm-email-atualizacao.php:15
+msgid "Sent to the customer when the parcel is out for delivery, has a delivery issue or is being returned, for the situations switched on in the Mandaê settings."
+msgstr ""
+
+#: includes/class-aesfm-email-atualizacao.php:24
+msgid "Order #{order_number}: {situation}"
+msgstr ""
+
+#: includes/class-aesfm-email-atualizacao.php:25
+msgid "Update on your delivery"
+msgstr ""
+
+#: includes/class-aesfm-email-atualizacao.php:26
+msgid "If you have any questions, just reply to this email."
+msgstr ""
+
+#. translators: 1: situation, 2: customer email
+#: includes/class-aesfm-email-atualizacao.php:43
+msgid "\"Delivery update\" email (%1$s) sent to %2$s."
+msgstr ""
+
+#. translators: %s: list of placeholders
+#: includes/class-aesfm-email-atualizacao.php:70
+msgid "Available placeholders: %s"
+msgstr ""
+
+#: includes/class-aesfm-email-enviado.php:14
+msgid "Order shipped (Mandaê)"
+msgstr ""
+
+#: includes/class-aesfm-email-enviado.php:15
+msgid "Sent to the customer once, when the parcel leaves with Mandaê, with the tracking code and link."
+msgstr ""
+
+#: includes/class-aesfm-email-enviado.php:24
+msgid "Your order #{order_number} has shipped"
+msgstr ""
+
+#: includes/class-aesfm-email-enviado.php:25
+msgid "Your order is on its way"
+msgstr ""
+
+#: includes/class-aesfm-email-enviado.php:26
+msgid "You can follow every step through the link above or in My account → Orders."
+msgstr ""
+
+#. translators: %s: customer email
+#: includes/class-aesfm-email-enviado.php:42
+msgid "\"Order shipped\" email sent to %s."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:14
+msgid "Real-time shipping rates, orders sent to Mandaê with labels, tracking and automatic order statuses."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:33
+msgid "Token, customer ID and tracking prefix are in the Mandaê app → Account settings → API. Sandbox and production have different values: each environment keeps its own."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:34
+msgid "Enable"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:34
+msgid "Quote shipping, send orders and track deliveries with Mandaê"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:35
+msgid "Environment"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:35
+msgid "Sandbox (tests, nothing is collected)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:35
+#: includes/funcoes.php:129
+msgid "Production"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:36
+msgid "Use sandbox on test and staging sites. Orders sent in sandbox are not collected."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:37
+msgid "Sandbox token"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:38
+msgid "Sandbox customer ID"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:39
+msgid "Sandbox tracking prefix"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:40
+msgid "Production token"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:41
+msgid "Production customer ID"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:42
+msgid "Production tracking prefix"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:43
+msgid "Given by Mandaê for your account. The tracking code becomes prefix + order number (e.g. ABCDE00012345)."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:44
+msgid "Tracking notice (webhook)"
+msgstr ""
+
+#. translators: %s: shipping zones URL
+#: includes/class-aesfm-integracao.php:49
+msgid "Each service (Economy, Express...) is a \"Mandaê\" shipping method in your <a href=\"%s\">shipping zones</a>, with its own name, price adjustment, free shipping and rules."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:50
+msgid "Pickup postcode"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:51
+msgid "Comes from the store postcode in WooCommerce → Settings → General when the plugin is installed. Change it if the parcels leave from another address. Used to calculate the shipping price; the pickup always happens at the address registered in your Mandaê account."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:52
+msgid "Declared value (insurance)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:52
+msgid "Quote and send with the value of the products declared"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:53
+msgid "Refund in case of loss or damage. Makes the shipping a little more expensive."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:54
+msgid "Product without weight or dimensions"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:55
+msgid "Do not quote (and warn in the dashboard)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:55
+msgid "Use the default weight and dimensions below"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:56
+msgid "Quoting with made-up data gives a wrong price. Prefer filling weight and dimensions in the Shipping tab of each product."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:57
+msgid "Default weight (kg)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:58
+msgid "Default height (cm)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:59
+msgid "Default width (cm)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:60
+msgid "Default length (cm)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:61
+msgid "Packaging weight (kg)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:62
+msgid "Box and filling, added to every quote and shipment."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:63
+msgid "Keep a quote for (minutes)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:64
+msgid "The same cart to the same postcode reuses the price for this time, without asking Mandaê again."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:68
+msgid "The order goes to Mandaê with the tracking code ready; the label is printed in the \"Mandaê\" box of the order or by the bulk action of the orders list. Only orders with Mandaê shipping go automatically."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:69
+msgid "Send automatically"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:70
+msgid "When the order reaches one of the statuses below"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:71
+msgid "When the NF-e is issued (invoice source below)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:72
+msgid "No: only with the button in the order"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:73
+msgid "With the NF-e option, the order goes as soon as its NF-e key appears, and the key goes with the parcel (required by Mandaê for most products)."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:73
+msgid "The NF-e option needs an invoice source (below); without one, the status rule is used."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:74
+msgid "Statuses that send"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:75
+msgid "Invoice (NF-e)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:75
+msgid "Send the NF-e number and key when the order has one"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:76
+msgid "Read from the invoice source below."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:77
+msgid "Invoice source"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:78
+msgid "Pickup note"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:79
+msgid "Goes with every parcel (e.g. \"Fragile\"). Up to 255 characters."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:80
+msgid "Label"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:81
+msgid "Store label: store logo, Code 128 barcode, printed from this panel"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:82
+msgid "Mandaê label: PDF generated by Mandaê (link valid for 1 hour)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:83
+msgid "The store label follows the Mandaê rules for labels printed by the store (sender, recipient, Code 128 barcode with the tracking code and the code in full, 10 × 15 cm). The logo is the site logo (Appearance → Customise). The other model stays available in the order box."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:84
+msgid "Store name at Mandaê"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:85
+msgid "Sales channel"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:86
+msgid "Shown in the Mandaê reports to separate stores or channels."
+msgstr ""
+
+#. translators: %s: email settings URL
+#: includes/class-aesfm-integracao.php:91
+msgid "What happens in each Mandaê situation. The status only moves forward (paid → registered → shipped → out for delivery → delivered); issue and return statuses apply from any point before delivery, and the order goes back to the flow when the delivery moves on. The texts of the customer emails are edited in <a href=\"%s\">WooCommerce → Settings → Emails</a>."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:92
+msgid "Situations"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:93
+msgid "Wait for Omie"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:93
+msgid "Only change to the \"registered\" status when the order is also in Omie"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:94
+msgid "Has effect only with the AE Omie plugin switched on."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:96
+msgid "Check tracking every (hours)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:97
+msgid "Used while the webhook is not arriving. With the webhook working, each open parcel is checked only once a day, as a backup."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:98
+msgid "Stop tracking after (days)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:99
+msgid "Tracking link"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:100
+msgid "Public page where the customer follows the parcel. {codigo} is replaced by the tracking code."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:101
+msgid "My account"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:101
+msgid "Show the tracking and its history in the order details"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:102
+msgid "Order emails"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:102
+msgid "Add the tracking code and link to the customer order emails"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:106
+#: includes/class-aesfm-integracao.php:205
+msgid "Alert the team"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:106
+msgid "Email when an order does not go to Mandaê, has a delivery issue, is being returned or was cancelled after sending"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:107
+msgid "Alert emails"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:107
+msgid "One or more, separated by commas."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:108
+msgid "Detailed log"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:108
+msgid "Save requests and responses in WooCommerce → Status → Logs (source aesfm), without the token"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:113
+msgid "Copied"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:113
+msgid "Copy"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:116
+msgid "Tracking"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:117
+msgid "Authentication key (header)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:118
+msgid "Authentication value (header)"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:119
+msgid "Item processed"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:121
+msgid "Tracking updates instantly and the shipping charged by Mandaê is noted in the order. In the Mandaê app → Settings → API → Webhooks, fill in:"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-aesfm-integracao.php:125
+msgid "Last notice received on %s."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-aesfm-integracao.php:125
+msgid "No notice received yet."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:126
+msgid "The value and the \"Item processed\" URL carry the store key: do not share them. A notice only makes the plugin query Mandaê again; nothing in it is applied directly."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:135
+msgid "Test connection"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:168
+msgid "Registered in Mandaê"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:168
+msgid "waiting for pickup"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:169
+msgid "Left the store"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:169
+msgid "posted or in transit"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:170
+#: includes/ocorrencias.php:44
+#: includes/rastreio.php:31
+msgid "Out for delivery"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:171
+#: includes/rastreio.php:32
+msgid "Delivery issue"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:171
+msgid "nobody home, address not found, refused..."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:172
+#: includes/ocorrencias.php:29
+#: includes/rastreio.php:33
+msgid "Being returned"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:173
+#: includes/ocorrencias.php:108
+#: includes/rastreio.php:33
+msgid "Returned to the store"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:174
+#: includes/ocorrencias.php:34
+#: includes/rastreio.php:32
+msgid "Delivered"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:199
+msgid "Do not change"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:205
+msgid "Mandaê situation"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:205
+msgid "Order status"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:205
+msgid "Email to the customer"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:205
+msgid "Show to the customer"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:222
+msgid "\"Order shipped\""
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:222
+msgid "\"Delivery update\""
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:223
+msgid "WooCommerce \"Completed order\""
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:226
+msgid "Always"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:231
+msgid "Team alerts go to the emails in \"Alerts and log\" (with \"Alert the team\" switched on there). Hidden situations do not appear in My account or in the history; the customer sees the last visible step."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:250
+msgid "Saved. To change it, paste the new one over it."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:251
+msgid "Remove"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:252
+msgid "The saved token cannot be read: the WordPress security keys (salts) or AESFM_KEY changed. Paste it again."
+msgstr ""
+
+#. translators: 1: field name, 2: reason
+#: includes/class-aesfm-integracao.php:264
+msgid "Mandaê · %1$s: %2$s"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:276
+msgid "invalid token (letters, digits, dot, dash; at least 16 characters)."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:283
+msgid "use only letters and digits, as shown in the Mandaê app."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:286
+msgid "2 to 10 letters or digits."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:290
+msgid "the postcode must have 8 digits."
+msgstr ""
+
+#. translators: 1: minimum, 2: maximum
+#: includes/class-aesfm-integracao.php:296
+msgid "use a number between %1$s and %2$s."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:308
+msgid "use only letters, digits, underscore, hyphen, colon and dot, as the field is saved in the order."
+msgstr ""
+
+#. translators: %s: where the NF-e is read from
+#: includes/class-aesfm-integracao.php:323
+msgid "In use: %s."
+msgstr ""
+
+#. translators: %s: where the NF-e is read from
+#: includes/class-aesfm-integracao.php:323
+msgid "No source yet: the orders have no NF-e to send."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:324
+msgid "Read without setting up: AE Omie and Nota Fiscal Eletrônica Webmania. Any other system: type the order field (meta key) where it saves the NF-e key, or let the plugin find it."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:327
+msgid "Detect in recent orders"
+msgstr ""
+
+#. translators: %d: number of orders checked
+#: includes/class-aesfm-integracao.php:334
+msgid "No field with a valid NF-e key in the last %d order. Issue an NF-e for an order and detect again."
+msgid_plural "No field with a valid NF-e key in the last %d orders. Issue an NF-e for an order and detect again."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of orders checked
+#: includes/class-aesfm-integracao.php:338
+msgid "Fields with a valid NF-e key in the last %d order:"
+msgid_plural "Fields with a valid NF-e key in the last %d orders:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of orders
+#: includes/class-aesfm-integracao.php:343
+msgid "%d order"
+msgid_plural "%d orders"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: invoice plugin name
+#: includes/class-aesfm-integracao.php:347
+msgid "already read from %s"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:349
+msgid "in use"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:351
+msgid "Use this field"
+msgstr ""
+
+#. translators: %s: list of CNPJs
+#: includes/class-aesfm-integracao.php:358
+msgid "Keys from more than one issuer were found (%s). Fill in the issuer CNPJ below to accept only the store notes."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:364
+msgid "For developers: sending the NF-e by code"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:365
+msgid "1. Save the NF-e access key (44 characters) in an order field and type it above. Or return it with the filter:"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:370
+msgid "2. When the NF-e is authorised, tell the plugin, so the order goes at once (without it, the hourly check picks it up):"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:371
+msgid "order object or ID"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:372
+msgid "3. Optional: the name shown in \"In use\":"
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:374
+msgid "Only NF-e (model 55) keys with a correct check digit are accepted, including the alphanumeric CNPJ; the number is taken from the key when not given. Through the WooCommerce REST API, an external system can write the key in the order meta_data and the plugin notices it when the order is saved."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:384
+msgid "choose at least one status."
+msgstr ""
+
+#: includes/class-aesfm-integracao.php:398
+msgid "use an https:// address with {codigo} where the code goes."
+msgstr ""
+
+#. translators: %s: invalid emails
+#: includes/class-aesfm-integracao.php:404
+msgid "invalid email: %s."
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:15
+msgid "Real-time rate from Mandaê for one service. Add one per service you want to offer (Economy, Express...). Token and general rules: WooCommerce → Settings → Integration → Mandaê."
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:28
+msgid "Name at checkout"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:28
+msgid "What the customer sees, e.g. \"Standard delivery\"."
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:29
+msgid "Mandaê service"
+msgstr ""
+
+#. translators: %s: settings URL
+#: includes/class-aesfm-metodo.php:31
+msgid "The list shows first the services Mandaê returned for your account. Missing one? <a href=\"%s\">Test the connection</a> to update it."
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:33
+msgid "Delivery time"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:34
+msgid "Show delivery time"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:34
+msgid "Show \"up to N business days\" next to the name"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:35
+msgid "Extra business days"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:36
+msgid "Time to pick and pack before Mandaê collects. Added to the time Mandaê informs."
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:38
+msgid "Price"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:39
+msgid "Fixed adjustment (R$)"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:40
+msgid "Added to the Mandaê price (packaging, handling). Negative gives a discount."
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:41
+msgid "Percentage adjustment (%)"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:42
+msgid "Percentage of the Mandaê price added (or subtracted, if negative)."
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:43
+msgid "Rounding"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:44
+msgid "Do not round"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:44
+msgid "Round up to the next real (R$ 23,40 → R$ 24,00)"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:44
+msgid "End in ,90 (R$ 23,40 → R$ 23,90)"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:45
+msgid "Free above (R$)"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:45
+msgid "off"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:46
+msgid "Products subtotal (after coupons) from which this service is free. Empty = never."
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:47
+msgid "Free shipping coupon"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:47
+msgid "Free when the cart has a coupon that grants free shipping"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:49
+msgid "When to offer"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:50
+msgid "Minimum order (R$)"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:50
+msgid "no minimum"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:51
+msgid "Maximum order (R$)"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:51
+msgid "no maximum"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:52
+msgid "Maximum weight (kg)"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:52
+msgid "no limit"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:53
+msgid "Shipping classes"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:54
+msgid "All products"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:54
+msgid "Only when every product is in the classes below"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:54
+msgid "Hide when any product is in the classes below"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:55
+msgid "Classes"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:56
+msgid "No shipping classes created in WooCommerce → Settings → Shipping → Classes."
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:58
+msgid "If Mandaê does not answer"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:59
+msgid "Behaviour"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:60
+msgid "Hide this service"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:60
+msgid "Show a fixed price and time"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:61
+msgid "Network failure or Mandaê out of the air. A postcode Mandaê does not serve is always hidden."
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:62
+msgid "Fixed price (R$)"
+msgstr ""
+
+#: includes/class-aesfm-metodo.php:63
+msgid "Fixed time (business days)"
+msgstr ""
+
+#. translators: 1: field name, 2: minimum, 3: maximum
+#: includes/class-aesfm-metodo.php:76
+msgid "Mandaê: \"%1$s\" must be a number between %2$s and %3$s."
+msgstr ""
+
+#. translators: %d: business days
+#: includes/class-aesfm-metodo.php:167
+msgid "up to %d business day"
+msgid_plural "up to %d business days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-aesfm-metodo.php:172
+msgid "Estimated delivery"
+msgstr ""
+
+#: includes/conta.php:22
+#: includes/conta.php:42
+#: includes/conta.php:45
+msgid "Delivery tracking"
+msgstr ""
+
+#: includes/conta.php:25
+#: includes/conta.php:45
+#: templates/emails/aesfm-atualizacao.php:21
+#: templates/emails/aesfm-pedido-enviado.php:20
+#: templates/emails/plain/aesfm-atualizacao.php:20
+#: templates/emails/plain/aesfm-pedido-enviado.php:18
+msgid "tracking code"
+msgstr ""
+
+#: includes/conta.php:25
+msgid "Track on the carrier site"
+msgstr ""
+
+#. translators: %s: estimated delivery date
+#: includes/conta.php:28
+#: templates/emails/aesfm-pedido-enviado.php:23
+#: templates/emails/plain/aesfm-pedido-enviado.php:20
+msgid "Estimated delivery by %s."
+msgstr ""
+
+#: includes/conta.php:46
+#: templates/emails/aesfm-atualizacao.php:24
+#: templates/emails/aesfm-pedido-enviado.php:28
+#: templates/emails/plain/aesfm-atualizacao.php:21
+#: templates/emails/plain/aesfm-pedido-enviado.php:22
+msgid "Track delivery"
+msgstr ""
+
+#: includes/cotacao.php:82
+msgid "Fill in the store postcode in WooCommerce → Settings → General, or the pickup postcode in the Mandaê settings."
+msgstr ""
+
+#. translators: %s: list of Mandaê services
+#: includes/cotacao.php:88
+msgid "Connected. Services available for the pickup postcode: %s."
+msgstr ""
+
+#: includes/cotacao.php:114
+#: includes/cotacao.php:121
+msgid "Mandaê is not quoting shipping"
+msgstr ""
+
+#: includes/cotacao.php:114
+msgid "for carts with this product: weight or dimensions are missing in the Shipping tab."
+msgstr ""
+
+#. translators: %d: number of other products
+#: includes/cotacao.php:120
+msgid "and %d more"
+msgstr ""
+
+#: includes/cotacao.php:122
+msgid "for carts with these products, because weight or dimensions are missing (Shipping tab of the product):"
+msgstr ""
+
+#: includes/envio.php:75
+msgid "CPF or CNPJ"
+msgstr ""
+
+#: includes/envio.php:77
+msgid "recipient name"
+msgstr ""
+
+#: includes/envio.php:78
+msgid "postcode"
+msgstr ""
+
+#: includes/envio.php:79
+msgid "street"
+msgstr ""
+
+#: includes/envio.php:80
+msgid "neighbourhood"
+msgstr ""
+
+#: includes/envio.php:81
+msgid "city"
+msgstr ""
+
+#: includes/envio.php:82
+msgid "state"
+msgstr ""
+
+#: includes/envio.php:83
+msgid "email"
+msgstr ""
+
+#: includes/envio.php:101
+msgid "product that needs shipping"
+msgstr ""
+
+#. translators: %s: tracking code
+#: includes/envio.php:142
+#: includes/envio.php:156
+msgid "Order already sent to Mandaê (%s)."
+msgstr ""
+
+#: includes/envio.php:146
+msgid "Order not paid or cancelled: it does not go to Mandaê."
+msgstr ""
+
+#: includes/envio.php:147
+msgid "The shipping method of the order is not Mandaê."
+msgstr ""
+
+#: includes/envio.php:151
+msgid "This order is already being sent."
+msgstr ""
+
+#. translators: %s: missing fields
+#: includes/envio.php:161
+msgid "Data missing to send to Mandaê: %s. Fix it in the order and click \"Send to Mandaê\"."
+msgstr ""
+
+#. translators: 1: Mandaê service, 2: tracking code
+#: includes/envio.php:177
+msgid "Sent to Mandaê (%1$s). Tracking code: %2$s. Print the label in the \"Mandaê\" box of the order."
+msgstr ""
+
+#. translators: %s: tracking code
+#: includes/envio.php:182
+msgid "Order sent to Mandaê. Tracking code: %s."
+msgstr ""
+
+#. translators: 1: site address where production was set up, 2: current site address
+#: includes/envio.php:191
+msgid "Sending is paused: Mandaê production was set up on %1$s and this site is %2$s (copied database?). If this is the real store, open the Mandaê settings and save them to confirm."
+msgstr ""
+
+#. translators: %s: time until the next attempt
+#: includes/envio.php:202
+msgid "New automatic attempt in %s."
+msgstr ""
+
+#: includes/envio.php:209
+msgid "Order did not go to Mandaê"
+msgstr ""
+
+#: includes/envio.php:250
+msgid "Order in Omie and in Mandaê: being prepared for pickup."
+msgstr ""
+
+#: includes/envio.php:250
+msgid "Order registered in Mandaê: being prepared for pickup."
+msgstr ""
+
+#. translators: %s: tracking code
+#: includes/envio.php:272
+msgid "The order was cancelled after being sent to Mandaê (%s). If it has not been collected yet, cancel the parcel in the Mandaê app; if it has, ask for the return."
+msgstr ""
+
+#. translators: %s: tracking code
+#: includes/envio.php:274
+msgid "The order was refunded after being sent to Mandaê (%s). If it has not been collected yet, cancel the parcel in the Mandaê app; if it has, ask for the return."
+msgstr ""
+
+#: includes/envio.php:276
+msgid "Cancel the parcel in Mandaê"
+msgstr ""
+
+#: includes/envio.php:284
+#: includes/etiqueta.php:153
+msgid "No order of the selection was sent to Mandaê."
+msgstr ""
+
+#: includes/envio.php:287
+msgid "Mandaê did not return the label link."
+msgstr ""
+
+#: includes/envio.php:290
+msgid "Mandaê returned a label link from an unexpected address."
+msgstr ""
+
+#. translators: %d: number of labels
+#: includes/etiqueta.php:138
+msgid "%d Mandaê label"
+msgid_plural "%d Mandaê labels"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/etiqueta.php:143
+msgid "Back to the order"
+msgstr ""
+
+#: includes/etiqueta.php:143
+msgid "Orders"
+msgstr ""
+
+#: includes/etiqueta.php:144
+msgid "Size:"
+msgstr ""
+
+#: includes/etiqueta.php:145
+msgid "10 × 15 cm (thermal printer)"
+msgstr ""
+
+#: includes/etiqueta.php:145
+msgid "A4, 4 per sheet"
+msgstr ""
+
+#. translators: %d: number of orders
+#: includes/etiqueta.php:150
+msgid "Print"
+msgstr ""
+
+#: includes/etiqueta.php:171
+msgid "Order"
+msgstr ""
+
+#. translators: %d: number of items
+#: includes/etiqueta.php:172
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/etiqueta.php:175
+msgid "Recipient"
+msgstr ""
+
+#: includes/etiqueta.php:183
+msgid "Sender"
+msgstr ""
+
+#: includes/funcoes.php:17
+msgid "Economy"
+msgstr ""
+
+#: includes/funcoes.php:18
+msgid "Express"
+msgstr ""
+
+#: includes/funcoes.php:19
+msgid "Super express"
+msgstr ""
+
+#: includes/funcoes.php:20
+msgid "Same day"
+msgstr ""
+
+#. translators: %s: Mandaê service name
+#: includes/funcoes.php:27
+msgid "%s (not returned for your account so far)"
+msgstr ""
+
+#: includes/funcoes.php:129
+msgid "Sandbox"
+msgstr ""
+
+#: includes/funcoes.php:146
+msgid "Mandaê API token missing."
+msgstr ""
+
+#. translators: %s: connection error
+#: includes/funcoes.php:157
+msgid "Mandaê did not answer: %s"
+msgstr ""
+
+#: includes/funcoes.php:168
+msgid "Mandaê refused the token. Check that it is the token of the selected environment."
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: messages from Mandaê
+#: includes/funcoes.php:170
+msgid "Mandaê answered %1$d%2$s"
+msgstr ""
+
+#. translators: 1: subject, 2: order number, 3: store name
+#: includes/funcoes.php:242
+msgid "[Mandaê] %1$s · order #%2$s · %3$s"
+msgstr ""
+
+#. translators: 1: order number, 2: customer name, 3: message, 4: order edit link
+#: includes/funcoes.php:244
+msgid ""
+"Order #%1$s (%2$s)\n"
+"\n"
+"%3$s\n"
+"\n"
+"Open the order:\n"
+"%4$s"
+msgstr ""
+
+#: includes/funcoes.php:345
+msgid "A saved Mandaê token cannot be read because the WordPress security keys (salts) or AESFM_KEY changed. That environment is treated as not configured: paste the token again in the settings."
+msgstr ""
+
+#. translators: %s: plugin version
+#: includes/funcoes.php:353
+msgid "version %s"
+msgstr ""
+
+#: includes/funcoes.php:355
+msgid "Is it working well for you?"
+msgstr ""
+
+#: includes/funcoes.php:356
+msgid "Leave a review"
+msgstr ""
+
+#: includes/funcoes.php:357
+msgid "Do not show again"
+msgstr ""
+
+#. translators: 1: orders with the fields, 2: orders checked
+#: includes/funcoes.php:424
+msgid "%1$d of the last %2$d orders have CPF/CNPJ and neighbourhood."
+msgstr ""
+
+#: includes/funcoes.php:434
+msgid "A Brazilian checkout fields plugin is active."
+msgstr ""
+
+#: includes/funcoes.php:437
+msgid "Mandaê needs the recipient CPF/CNPJ and neighbourhood, which WooCommerce does not ask for. Install a Brazilian checkout fields plugin: Brazilian Market on WooCommerce for the classic checkout, or one built for the checkout blocks."
+msgstr ""
+
+#. translators: %s: order field (meta key)
+#: includes/nota.php:96
+msgid "order field %s"
+msgstr ""
+
+#: includes/nota.php:97
+msgid "custom code (aesfm_nota filter)"
+msgstr ""
+
+#: includes/nota.php:200
+msgid "Run the detection again and choose one of the fields found."
+msgstr ""
+
+#. translators: %s: order field (meta key)
+#: includes/nota.php:206
+msgid "The NF-e will be read from the order field %s."
+msgstr ""
+
+#: includes/ocorrencias.php:13
+msgid "A new delivery attempt will be made."
+msgstr ""
+
+#: includes/ocorrencias.php:14
+msgid "The store will get in touch with you if needed."
+msgstr ""
+
+#: includes/ocorrencias.php:15
+msgid "The store is already taking care of it."
+msgstr ""
+
+#: includes/ocorrencias.php:16
+msgid "The parcel will return to the store, which will get in touch with you."
+msgstr ""
+
+#: includes/ocorrencias.php:17
+msgid "Delivery refused"
+msgstr ""
+
+#: includes/ocorrencias.php:18
+msgid "Address not found"
+msgstr ""
+
+#: includes/ocorrencias.php:19
+msgid "Address needs checking"
+msgstr ""
+
+#: includes/ocorrencias.php:20
+msgid "Recipient not at home"
+msgstr ""
+
+#: includes/ocorrencias.php:21
+msgid "Place closed"
+msgstr ""
+
+#: includes/ocorrencias.php:22
+msgid "Ready for pickup"
+msgstr ""
+
+#: includes/ocorrencias.php:23
+msgid "On the route"
+msgstr ""
+
+#: includes/ocorrencias.php:24
+msgid "Arrived at a carrier unit"
+msgstr ""
+
+#: includes/ocorrencias.php:25
+msgid "Under tax inspection"
+msgstr ""
+
+#: includes/ocorrencias.php:26
+msgid "Invoice being checked"
+msgstr ""
+
+#: includes/ocorrencias.php:27
+msgid "Location not served"
+msgstr ""
+
+#: includes/ocorrencias.php:28
+msgid "Not picked up"
+msgstr ""
+
+#: includes/ocorrencias.php:31
+msgid "Order sent to the carrier"
+msgstr ""
+
+#: includes/ocorrencias.php:31
+msgid "The order was registered with Mandaê, the carrier responsible for the delivery."
+msgstr ""
+
+#: includes/ocorrencias.php:32
+msgid "Dispatched"
+msgstr ""
+
+#: includes/ocorrencias.php:32
+msgid "The parcel left the Mandaê distribution center and is on its way."
+msgstr ""
+
+#: includes/ocorrencias.php:33
+msgid "Handling started"
+msgstr ""
+
+#: includes/ocorrencias.php:33
+msgid "The carrier has started handling the parcel."
+msgstr ""
+
+#: includes/ocorrencias.php:34
+msgid "The order was delivered. Enjoy!"
+msgstr ""
+
+#: includes/ocorrencias.php:35
+msgid "The parcel was refused at delivery because the purchase was cancelled."
+msgstr ""
+
+#: includes/ocorrencias.php:36
+#: includes/ocorrencias.php:71
+#: includes/ocorrencias.php:82
+msgid "The carrier could not find the delivery address."
+msgstr ""
+
+#: includes/ocorrencias.php:37
+msgid "The parcel was refused at delivery due to a difference in the order."
+msgstr ""
+
+#: includes/ocorrencias.php:38
+msgid "The parcel was refused at delivery because it was damaged."
+msgstr ""
+
+#: includes/ocorrencias.php:39
+msgid "The carrier does not deliver to this postcode."
+msgstr ""
+
+#: includes/ocorrencias.php:40
+msgid "Delivery rescheduled"
+msgstr ""
+
+#: includes/ocorrencias.php:40
+msgid "The delivery was moved to a new date."
+msgstr ""
+
+#: includes/ocorrencias.php:41
+#: includes/ocorrencias.php:50
+#: includes/ocorrencias.php:113
+msgid "The place was closed at the time of delivery."
+msgstr ""
+
+#: includes/ocorrencias.php:42
+#: includes/ocorrencias.php:112
+msgid "The parcel is waiting to be picked up at the carrier unit."
+msgstr ""
+
+#: includes/ocorrencias.php:43
+#: includes/ocorrencias.php:63
+msgid "The parcel is going through a tax inspection, which may take a few extra days."
+msgstr ""
+
+#: includes/ocorrencias.php:44
+msgid "The parcel is on its way to the delivery address."
+msgstr ""
+
+#: includes/ocorrencias.php:45
+#: includes/rastreio.php:31
+msgid "In transit"
+msgstr ""
+
+#: includes/ocorrencias.php:45
+msgid "The parcel is on its way."
+msgstr ""
+
+#: includes/ocorrencias.php:46
+msgid "Parcel being located"
+msgstr ""
+
+#: includes/ocorrencias.php:46
+msgid "The carrier is locating the parcel in its system."
+msgstr ""
+
+#: includes/ocorrencias.php:47
+msgid "The carrier found a problem with the invoice."
+msgstr ""
+
+#: includes/ocorrencias.php:48
+msgid "Local holiday"
+msgstr ""
+
+#: includes/ocorrencias.php:48
+msgid "A local holiday may delay the delivery by a day."
+msgstr ""
+
+#: includes/ocorrencias.php:49
+#: includes/ocorrencias.php:77
+#: includes/ocorrencias.php:78
+msgid "Nobody was at the address at the time of delivery."
+msgstr ""
+
+#: includes/ocorrencias.php:51
+msgid "Handed over to Correios"
+msgstr ""
+
+#: includes/ocorrencias.php:51
+msgid "The parcel was handed over to Correios, who will finish the delivery."
+msgstr ""
+
+#: includes/ocorrencias.php:52
+#: includes/ocorrencias.php:56
+msgid "Delay on the route"
+msgstr ""
+
+#: includes/ocorrencias.php:52
+msgid "An incident with the delivery vehicle may delay the delivery."
+msgstr ""
+
+#: includes/ocorrencias.php:53
+#: includes/ocorrencias.php:79
+msgid "Recipient not known at the address"
+msgstr ""
+
+#: includes/ocorrencias.php:53
+#: includes/ocorrencias.php:79
+msgid "Nobody at the address knew the recipient."
+msgstr ""
+
+#: includes/ocorrencias.php:54
+#: includes/ocorrencias.php:121
+msgid "The parcel is on its way back to the store."
+msgstr ""
+
+#: includes/ocorrencias.php:55
+msgid "ID document required"
+msgstr ""
+
+#: includes/ocorrencias.php:55
+msgid "The recipient needs to show an ID document to receive the parcel."
+msgstr ""
+
+#: includes/ocorrencias.php:56
+msgid "An operational problem on the route may delay the delivery."
+msgstr ""
+
+#: includes/ocorrencias.php:57
+#: includes/ocorrencias.php:81
+msgid "Recipient moved"
+msgstr ""
+
+#: includes/ocorrencias.php:57
+#: includes/ocorrencias.php:81
+msgid "The recipient no longer lives at the address."
+msgstr ""
+
+#: includes/ocorrencias.php:58
+#: includes/ocorrencias.php:59
+msgid "Parcel damaged"
+msgstr ""
+
+#: includes/ocorrencias.php:58
+msgid "The parcel was damaged in transport."
+msgstr ""
+
+#: includes/ocorrencias.php:59
+msgid "Part of the parcel was damaged in transport."
+msgstr ""
+
+#: includes/ocorrencias.php:60
+msgid "Parcel lost"
+msgstr ""
+
+#: includes/ocorrencias.php:60
+msgid "The carrier reported that the parcel was lost."
+msgstr ""
+
+#: includes/ocorrencias.php:61
+msgid "Parcel partly lost"
+msgstr ""
+
+#: includes/ocorrencias.php:61
+msgid "Part of the parcel was lost in transport."
+msgstr ""
+
+#: includes/ocorrencias.php:62
+msgid "Parcel under review"
+msgstr ""
+
+#: includes/ocorrencias.php:62
+msgid "The carrier is reviewing the parcel."
+msgstr ""
+
+#: includes/ocorrencias.php:64
+#: includes/ocorrencias.php:101
+msgid "The parcel was refused at delivery."
+msgstr ""
+
+#: includes/ocorrencias.php:65
+#: includes/ocorrencias.php:98
+#: includes/ocorrencias.php:158
+msgid "Tracking update"
+msgstr ""
+
+#: includes/ocorrencias.php:65
+msgid "The carrier added an update about the parcel."
+msgstr ""
+
+#: includes/ocorrencias.php:66
+msgid "Parcel checked"
+msgstr ""
+
+#: includes/ocorrencias.php:66
+msgid "The parcel was checked by the carrier."
+msgstr ""
+
+#: includes/ocorrencias.php:67
+msgid "The carrier could not find the house number."
+msgstr ""
+
+#: includes/ocorrencias.php:68
+msgid "The carrier could not find the street."
+msgstr ""
+
+#: includes/ocorrencias.php:69
+msgid "The carrier could not find the address complement (flat, block, unit)."
+msgstr ""
+
+#: includes/ocorrencias.php:70
+msgid "Incomplete address"
+msgstr ""
+
+#: includes/ocorrencias.php:70
+msgid "Some address details are missing."
+msgstr ""
+
+#: includes/ocorrencias.php:72
+msgid "Correios could not find the delivery address."
+msgstr ""
+
+#: includes/ocorrencias.php:73
+msgid "The postcode does not match the address."
+msgstr ""
+
+#: includes/ocorrencias.php:74
+#: includes/rastreio.php:30
+msgid "Waiting for pickup"
+msgstr ""
+
+#: includes/ocorrencias.php:74
+msgid "The carrier received the parcel details and will pick it up at the store."
+msgstr ""
+
+#: includes/ocorrencias.php:75
+msgid "Parcel processed"
+msgstr ""
+
+#: includes/ocorrencias.php:75
+msgid "The parcel was processed at the distribution center."
+msgstr ""
+
+#: includes/ocorrencias.php:76
+msgid "Nobody was at the address, so the parcel is waiting to be picked up at the carrier unit."
+msgstr ""
+
+#: includes/ocorrencias.php:80
+#: includes/ocorrencias.php:92
+#: includes/ocorrencias.php:117
+msgid "Delivery not completed"
+msgstr ""
+
+#: includes/ocorrencias.php:80
+#: includes/ocorrencias.php:92
+msgid "The delivery could not be completed."
+msgstr ""
+
+#: includes/ocorrencias.php:83
+#: includes/ocorrencias.php:84
+#: includes/ocorrencias.php:85
+#: includes/ocorrencias.php:125
+msgid "The parcel is on its way to the next stop."
+msgstr ""
+
+#: includes/ocorrencias.php:86
+msgid "Parcel forwarded"
+msgstr ""
+
+#: includes/ocorrencias.php:86
+msgid "The parcel was forwarded to the next carrier unit."
+msgstr ""
+
+#: includes/ocorrencias.php:87
+#: includes/ocorrencias.php:88
+#: includes/ocorrencias.php:89
+#: includes/ocorrencias.php:127
+msgid "The parcel arrived at one of the carrier units."
+msgstr ""
+
+#: includes/ocorrencias.php:90
+msgid "Possible delay"
+msgstr ""
+
+#: includes/ocorrencias.php:90
+msgid "The carrier warned that the delivery may take a little longer."
+msgstr ""
+
+#: includes/ocorrencias.php:91
+msgid "Bad weather"
+msgstr ""
+
+#: includes/ocorrencias.php:91
+msgid "Bad weather may delay the delivery."
+msgstr ""
+
+#: includes/ocorrencias.php:93
+msgid "Order received by the carrier"
+msgstr ""
+
+#: includes/ocorrencias.php:93
+msgid "Mandaê received the order details. The parcel is being prepared for pickup."
+msgstr ""
+
+#: includes/ocorrencias.php:94
+#: includes/ocorrencias.php:95
+msgid "Parcel held by the carrier"
+msgstr ""
+
+#: includes/ocorrencias.php:94
+#: includes/ocorrencias.php:95
+msgid "The carrier reported a problem with the parcel."
+msgstr ""
+
+#: includes/ocorrencias.php:96
+msgid "Tax inspection completed"
+msgstr ""
+
+#: includes/ocorrencias.php:96
+msgid "The parcel was cleared and is on its way again."
+msgstr ""
+
+#: includes/ocorrencias.php:97
+#: includes/ocorrencias.php:103
+msgid "Delivery on hold"
+msgstr ""
+
+#: includes/ocorrencias.php:97
+msgid "The delivery is on hold for now."
+msgstr ""
+
+#: includes/ocorrencias.php:98
+msgid "The carrier could not update the tracking right now. New updates will appear here."
+msgstr ""
+
+#: includes/ocorrencias.php:99
+#: includes/ocorrencias.php:119
+msgid "The parcel was not picked up at the carrier unit in time."
+msgstr ""
+
+#: includes/ocorrencias.php:100
+msgid "Pickup at the carrier unit"
+msgstr ""
+
+#: includes/ocorrencias.php:100
+msgid "The recipient asked to pick up the parcel at the carrier unit."
+msgstr ""
+
+#: includes/ocorrencias.php:102
+msgid "The parcel was refused by someone at the address."
+msgstr ""
+
+#: includes/ocorrencias.php:103
+msgid "The parcel is held by the carrier."
+msgstr ""
+
+#: includes/ocorrencias.php:104
+msgid "Return received by Mandaê"
+msgstr ""
+
+#: includes/ocorrencias.php:104
+msgid "The returned parcel arrived at the Mandaê distribution center."
+msgstr ""
+
+#: includes/ocorrencias.php:105
+msgid "Return in progress"
+msgstr ""
+
+#: includes/ocorrencias.php:105
+msgid "The return is being processed."
+msgstr ""
+
+#: includes/ocorrencias.php:106
+msgid "Return requested by the store"
+msgstr ""
+
+#: includes/ocorrencias.php:106
+msgid "The store asked for the parcel to come back."
+msgstr ""
+
+#: includes/ocorrencias.php:107
+msgid "Returned to Mandaê"
+msgstr ""
+
+#: includes/ocorrencias.php:107
+msgid "The parcel is back at the Mandaê distribution center."
+msgstr ""
+
+#: includes/ocorrencias.php:108
+msgid "The parcel is back at the store."
+msgstr ""
+
+#: includes/ocorrencias.php:109
+msgid "Delivery pending"
+msgstr ""
+
+#: includes/ocorrencias.php:109
+msgid "The delivery has a pending issue."
+msgstr ""
+
+#: includes/ocorrencias.php:110
+#: includes/ocorrencias.php:140
+msgid "Pending issue answered"
+msgstr ""
+
+#: includes/ocorrencias.php:110
+#: includes/ocorrencias.php:140
+msgid "The pending issue with the carrier was answered."
+msgstr ""
+
+#: includes/ocorrencias.php:111
+msgid "Pending issue solved"
+msgstr ""
+
+#: includes/ocorrencias.php:111
+msgid "The pending issue was solved and the delivery continues."
+msgstr ""
+
+#: includes/ocorrencias.php:114
+msgid "The carrier does not deliver to this location."
+msgstr ""
+
+#: includes/ocorrencias.php:115
+msgid "The carrier cannot deliver to this location for safety reasons."
+msgstr ""
+
+#: includes/ocorrencias.php:116
+msgid "The carrier does not deliver to this rural area."
+msgstr ""
+
+#: includes/ocorrencias.php:117
+msgid "The courier could not wait any longer at the address."
+msgstr ""
+
+#: includes/ocorrencias.php:118
+msgid "Delivery restrictions"
+msgstr ""
+
+#: includes/ocorrencias.php:118
+msgid "There are delivery restrictions in the area, which may delay the delivery."
+msgstr ""
+
+#: includes/ocorrencias.php:120
+msgid "Parcel above the size limit"
+msgstr ""
+
+#: includes/ocorrencias.php:120
+msgid "The parcel is larger than the carrier accepts."
+msgstr ""
+
+#: includes/ocorrencias.php:122
+msgid "The parcel was sent back to the store."
+msgstr ""
+
+#: includes/ocorrencias.php:123
+msgid "Picked up"
+msgstr ""
+
+#: includes/ocorrencias.php:123
+msgid "The carrier picked up the parcel at the store and checked it."
+msgstr ""
+
+#: includes/ocorrencias.php:124
+msgid "Duplicate record"
+msgstr ""
+
+#: includes/ocorrencias.php:124
+msgid "The carrier found a duplicate record of the parcel."
+msgstr ""
+
+#: includes/ocorrencias.php:126
+#: includes/ocorrencias.php:133
+msgid "Label being replaced"
+msgstr ""
+
+#: includes/ocorrencias.php:126
+msgid "The parcel needs a new label."
+msgstr ""
+
+#: includes/ocorrencias.php:128
+msgid "The neighbourhood in the address seems to be wrong."
+msgstr ""
+
+#: includes/ocorrencias.php:129
+msgid "The street in the address seems to be wrong."
+msgstr ""
+
+#: includes/ocorrencias.php:130
+msgid "The house number seems to be wrong."
+msgstr ""
+
+#: includes/ocorrencias.php:131
+msgid "The state in the address seems to be wrong."
+msgstr ""
+
+#: includes/ocorrencias.php:132
+msgid "Shipment cancelled"
+msgstr ""
+
+#: includes/ocorrencias.php:132
+msgid "The shipment was cancelled."
+msgstr ""
+
+#: includes/ocorrencias.php:133
+msgid "The carrier could not read the label."
+msgstr ""
+
+#: includes/ocorrencias.php:134
+msgid "The carrier could not read the invoice."
+msgstr ""
+
+#: includes/ocorrencias.php:135
+msgid "Delay at the carrier"
+msgstr ""
+
+#: includes/ocorrencias.php:135
+msgid "The carrier had a processing problem."
+msgstr ""
+
+#: includes/ocorrencias.php:136
+msgid "The recipient name needs to be corrected."
+msgstr ""
+
+#: includes/ocorrencias.php:137
+msgid "The invoice needs to be attached again."
+msgstr ""
+
+#: includes/ocorrencias.php:138
+msgid "The invoice needs to be replaced."
+msgstr ""
+
+#: includes/ocorrencias.php:139
+msgid "The invoice is still being registered."
+msgstr ""
+
+#: includes/ocorrencias.php:141
+msgid "Pickup being rescheduled"
+msgstr ""
+
+#: includes/ocorrencias.php:141
+msgid "The pickup window at the store expired and is being rescheduled."
+msgstr ""
+
+#: includes/ocorrencias.php:142
+msgid "The printed invoice is missing."
+msgstr ""
+
+#: includes/ocorrencias.php:143
+msgid "Parcels split"
+msgstr ""
+
+#: includes/ocorrencias.php:143
+msgid "The parcels of this order were separated and may arrive at different times."
+msgstr ""
+
+#. translators: %d: Mandaê event code
+#: includes/ocorrencias.php:164
+msgid "code %d"
+msgstr ""
+
+#: includes/ocorrencias.php:177
+msgid "No movement yet. The history appears here as soon as the carrier records the first update."
+msgstr ""
+
+#: includes/ocorrencias.php:187
+msgid "Mandaê:"
+msgstr ""
+
+#: includes/rastreio.php:30
+msgid "Shipped"
+msgstr ""
+
+#. translators: 1: tracking code, 2: Mandaê description
+#: includes/rastreio.php:172
+msgid "Delivery moving again with Mandaê (%1$s)%2$s."
+msgstr ""
+
+#. translators: 1: tracking code, 2: Mandaê description
+#: includes/rastreio.php:174
+msgid "Out for delivery with Mandaê (%1$s)%2$s."
+msgstr ""
+
+#. translators: %s: delivery date
+#: includes/rastreio.php:178
+msgid "Delivered by Mandaê on %s (automatic tracking)."
+msgstr ""
+
+#. translators: %s: delivery date
+#: includes/rastreio.php:178
+msgid "Delivered by Mandaê (automatic tracking)."
+msgstr ""
+
+#. translators: 1: situation, 2: Mandaê description
+#: includes/rastreio.php:183
+msgid "Mandaê: %1$s%2$s."
+msgstr ""
+
+#. translators: 1: situation, 2: Mandaê description, 3: tracking code
+#: includes/rastreio.php:189
+msgid ""
+"%1$s: %2$s\n"
+"Tracking code: %3$s\n"
+"\n"
+"It is worth talking to the customer and, if needed, to Mandaê."
+msgstr ""
+
+#. translators: 1: tracking code, 2: Mandaê description
+#: includes/rastreio.php:232
+msgid "Parcel left with Mandaê (%1$s)%2$s."
+msgstr ""
+
+#. translators: 1: tracking code, 2: price charged by Mandaê, 3: shipping paid by the customer
+#: includes/rastreio.php:256
+msgid "Mandaê dispatched parcel %1$s. Shipping charged by Mandaê: %2$s (customer paid %3$s)."
+msgstr ""
+
+#. translators: %s: customer first name
+#: templates/emails/aesfm-atualizacao.php:14
+#: templates/emails/aesfm-pedido-enviado.php:14
+#: templates/emails/plain/aesfm-atualizacao.php:14
+#: templates/emails/plain/aesfm-pedido-enviado.php:14
+msgid "Hi %s,"
+msgstr ""
+
+#. translators: %s: order number
+#: templates/emails/aesfm-atualizacao.php:16
+#: templates/emails/plain/aesfm-atualizacao.php:16
+msgid "There is news about the delivery of your order #%s:"
+msgstr ""
+
+#. translators: %s: order number
+#: templates/emails/aesfm-pedido-enviado.php:16
+#: templates/emails/plain/aesfm-pedido-enviado.php:16
+msgid "Your order #%s has left our store and is now with the carrier."
+msgstr ""
